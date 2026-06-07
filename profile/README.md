@@ -1,4 +1,4 @@
-# DicetriX
+# DicetriX (Public Profile)
 
 **DicetriX** builds structured software solutions for modern businesses, with a focus on scalable SaaS products, automation, and intelligent workflow systems.
 
